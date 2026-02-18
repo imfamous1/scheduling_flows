@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Excel temp
+~$*.xlsx
+~$*.xls
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
